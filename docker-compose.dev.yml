@@ -1,5 +1,3 @@
-version: "3.9"
-
 services:
   # 🗄️ MongoDB Database
   mongo:
@@ -40,10 +38,27 @@ services:
     ports:
       - "5173:5173"
     environment:
-      # 👇 This URL must be accessible from your browser (so use localhost)
       - VITE_API_URL=http://localhost:5002/api
     depends_on:
       - backend
 
+  # 🟦 Jenkins CI/CD
+  jenkins:
+    image: jenkins/jenkins:lts
+    container_name: project1-jenkins
+    user: root
+    ports:
+      - "8081:8080"   # Changed host port to 8081 to avoid conflicts
+      - "50000:50000"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock  # Docker access
+      - ./jenkins_home:/var/jenkins_home          # Persist Jenkins data
+      - /usr/bin/docker:/usr/bin/docker           # Docker CLI inside container
+    depends_on:
+      - backend
+      - frontend
+    restart: unless-stopped
+
 volumes:
   mongo-data:
+  jenkins_home:
