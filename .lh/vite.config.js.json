@@ -1,0 +1,62 @@
+{
+    "sourceFile": "vite.config.js",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 11,
+            "patches": [
+                {
+                    "date": 1756100160161,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1756100170611,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,6 +3,8 @@\n \n // https://vite.dev/config/\n export default defineConfig({\n   plugins: [react()],\n-  server\n+  server:{\n+    ho\n+  }\n })\n"
+                },
+                {
+                    "date": 1756100176181,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,7 +4,7 @@\n // https://vite.dev/config/\n export default defineConfig({\n   plugins: [react()],\n   server:{\n-    ho\n+    host:true\n   }\n })\n"
+                },
+                {
+                    "date": 1756100184512,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,7 +4,8 @@\n // https://vite.dev/config/\n export default defineConfig({\n   plugins: [react()],\n   server:{\n-    host:true\n+    host:true,\n+    port:\n   }\n })\n"
+                },
+                {
+                    "date": 1756100190277,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,7 +5,8 @@\n export default defineConfig({\n   plugins: [react()],\n   server:{\n     host:true,\n-    port:\n+    port:5173,\n+    \n   }\n })\n"
+                },
+                {
+                    "date": 1756100196704,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,7 +6,7 @@\n   plugins: [react()],\n   server:{\n     host:true,\n     port:5173,\n-    \n+    watch:\n   }\n })\n"
+                },
+                {
+                    "date": 1756100217344,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,7 +6,9 @@\n   plugins: [react()],\n   server:{\n     host:true,\n     port:5173,\n-    watch:\n+    watch:{\n+      \n+    }\n   }\n })\n"
+                },
+                {
+                    "date": 1756100239852,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,8 +7,8 @@\n   server:{\n     host:true,\n     port:5173,\n     watch:{\n-      \n+      use\n     }\n   }\n })\n"
+                },
+                {
+                    "date": 1756100247432,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,8 +7,8 @@\n   server:{\n     host:true,\n     port:5173,\n     watch:{\n-      use\n+      usePolling:true\n     }\n   }\n })\n"
+                },
+                {
+                    "date": 1756100254768,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,8 +7,8 @@\n   server:{\n     host:true,\n     port:5173,\n     watch:{\n-      usePolling:true\n+      usePolling:true,\n     }\n-  }\n+  },\n })\n"
+                },
+                {
+                    "date": 1756100260301,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,7 +8,7 @@\n     host:true,\n     port:5173,\n     watch:{\n       usePolling:true,\n-    }\n+    },\n   },\n })\n"
+                },
+                {
+                    "date": 1756100265793,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,5 +10,5 @@\n     watch:{\n       usePolling:true,\n     },\n   },\n-})\n+});\n"
+                }
+            ],
+            "date": 1756100160161,
+            "name": "Commit-0",
+            "content": "import { defineConfig } from 'vite'\nimport react from '@vitejs/plugin-react'\n\n// https://vite.dev/config/\nexport default defineConfig({\n  plugins: [react()],\n  server\n})\n"
+        }
+    ]
+}

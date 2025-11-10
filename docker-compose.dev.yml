@@ -1,0 +1,49 @@
+version: "3.9"
+
+services:
+  # 🗄️ MongoDB Database
+  mongo:
+    image: mongo:6
+    container_name: mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  # ⚙️ Backend (Node.js + Express)
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: backend
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+    ports:
+      - "5002:5002"
+    environment:
+      - PORT=5002
+      - JWT_SECRET=your_secret_key_here
+      - MONGO_URI=mongodb://mongo:27017/devops_db
+    depends_on:
+      - mongo
+
+  # 💻 Frontend (React + Vite)
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: frontend
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    ports:
+      - "5173:5173"
+    environment:
+      # 👇 This URL must be accessible from your browser (so use localhost)
+      - VITE_API_URL=http://localhost:5002/api
+    depends_on:
+      - backend
+
+volumes:
+  mongo-data:

@@ -1,0 +1,22 @@
+{
+    "sourceFile": "src/pages/Home.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1756706062839,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1756706194114,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n // src/pages/Home.js\r\n export default function Home() {\r\n   return (\r\n-    <div className=\"p-6 text-center\">\r\n-      <h2 className=\"text-3xl font-bold mb-4\">Welcome to UniCanteen</h2>\r\n-      <p className=\"text-lg\">Order your favorite meals easily from the campus canteen.</p>\r\n+    <div className=\"p-10 text-center bg-gray-50 min-h-screen\">\r\n+      <h2 className=\"text-4xl font-bold mb-6 text-blue-700\">Welcome to UniCanteen</h2>\r\n+      <p className=\"text-lg text-gray-700\">Order your favorite meals easily from the campus canteen.</p>\r\n     </div>\r\n   );\r\n }\r\n"
+                }
+            ],
+            "date": 1756706062839,
+            "name": "Commit-0",
+            "content": "// src/pages/Home.js\r\nexport default function Home() {\r\n  return (\r\n    <div className=\"p-6 text-center\">\r\n      <h2 className=\"text-3xl font-bold mb-4\">Welcome to UniCanteen</h2>\r\n      <p className=\"text-lg\">Order your favorite meals easily from the campus canteen.</p>\r\n    </div>\r\n  );\r\n}\r\n"
+        }
+    ]
+}

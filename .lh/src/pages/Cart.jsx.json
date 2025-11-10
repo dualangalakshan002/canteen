@@ -1,0 +1,22 @@
+{
+    "sourceFile": "src/pages/Cart.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1756706101623,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1756706217992,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,26 +2,29 @@\n export default function Cart({ cart, removeFromCart }) {\r\n   const total = cart.reduce((sum, item) => sum + item.price, 0);\r\n \r\n   return (\r\n-    <div className=\"p-6\">\r\n-      <h2 className=\"text-2xl font-bold mb-4\">Your Cart</h2>\r\n+    <div className=\"p-8 bg-gray-50 min-h-screen\">\r\n+      <h2 className=\"text-3xl font-bold mb-6 text-blue-700\">Your Cart</h2>\r\n       {cart.length === 0 ? (\r\n-        <p>No items in cart.</p>\r\n+        <p className=\"text-gray-500\">No items in cart.</p>\r\n       ) : (\r\n-        <div>\r\n+        <div className=\"bg-white shadow rounded-xl p-6\">\r\n           {cart.map((item, index) => (\r\n-            <div key={index} className=\"flex justify-between p-2 border-b\">\r\n-              <span>{item.name}</span>\r\n-              <span>Rs. {item.price}</span>\r\n+            <div key={index} className=\"flex justify-between items-center border-b py-3\">\r\n+              <span className=\"font-medium\">{item.name}</span>\r\n+              <span className=\"text-gray-600\">Rs. {item.price}</span>\r\n               <button \r\n                 onClick={() => removeFromCart(index)} \r\n-                className=\"text-red-500\">\r\n+                className=\"text-red-500 hover:text-red-700\">\r\n                 Remove\r\n               </button>\r\n             </div>\r\n           ))}\r\n-          <h3 className=\"mt-4 font-bold\">Total: Rs. {total}</h3>\r\n+          <h3 className=\"mt-4 text-xl font-bold\">Total: Rs. {total}</h3>\r\n+          <button className=\"mt-4 bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg\">\r\n+            Checkout\r\n+          </button>\r\n         </div>\r\n       )}\r\n     </div>\r\n   );\r\n"
+                }
+            ],
+            "date": 1756706101622,
+            "name": "Commit-0",
+            "content": "// src/pages/Cart.js\r\nexport default function Cart({ cart, removeFromCart }) {\r\n  const total = cart.reduce((sum, item) => sum + item.price, 0);\r\n\r\n  return (\r\n    <div className=\"p-6\">\r\n      <h2 className=\"text-2xl font-bold mb-4\">Your Cart</h2>\r\n      {cart.length === 0 ? (\r\n        <p>No items in cart.</p>\r\n      ) : (\r\n        <div>\r\n          {cart.map((item, index) => (\r\n            <div key={index} className=\"flex justify-between p-2 border-b\">\r\n              <span>{item.name}</span>\r\n              <span>Rs. {item.price}</span>\r\n              <button \r\n                onClick={() => removeFromCart(index)} \r\n                className=\"text-red-500\">\r\n                Remove\r\n              </button>\r\n            </div>\r\n          ))}\r\n          <h3 className=\"mt-4 font-bold\">Total: Rs. {total}</h3>\r\n        </div>\r\n      )}\r\n    </div>\r\n  );\r\n}\r\n"
+        }
+    ]
+}

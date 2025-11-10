@@ -1,0 +1,122 @@
+{
+    "sourceFile": "Dockerfile",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 26,
+            "patches": [
+                {
+                    "date": 1756100454781,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1756100472926,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-Fr\n\\ No newline at end of file\n+FROM \n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100479741,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-FROM \n\\ No newline at end of file\n+FROM node:a\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100486254,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-FROM node:a\n\\ No newline at end of file\n+FROM node:alpine\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100515943,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-FROM node:alpine\n\\ No newline at end of file\n+FROM node:alpine\r\n"
+                },
+                {
+                    "date": 1756100548417,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,2 @@\n FROM node:alpine\r\n+WORKDIR /path\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100553640,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,2 +1,3 @@\n FROM node:alpine\r\n-WORKDIR /path\n\\ No newline at end of file\n+WORKDIR /path\r\n+C\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100561264,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n FROM node:alpine\r\n WORKDIR /path\r\n-C\n\\ No newline at end of file\n+Co\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100567722,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n FROM node:alpine\r\n WORKDIR /path\r\n-Co\n\\ No newline at end of file\n+COPY p\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100573106,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n FROM node:alpine\r\n WORKDIR /path\r\n-COPY p\n\\ No newline at end of file\n+COPY packege\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100578285,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n FROM node:alpine\r\n WORKDIR /path\r\n-COPY packege\n\\ No newline at end of file\n+COPY package\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100584250,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n FROM node:alpine\r\n WORKDIR /path\r\n-COPY package\n\\ No newline at end of file\n+COPY package dest\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100609990,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n FROM node:alpine\r\n WORKDIR /path\r\n-COPY package dest\n\\ No newline at end of file\n+COPY package\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100618905,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n FROM node:alpine\r\n WORKDIR /path\r\n-COPY package\n\\ No newline at end of file\n+COPY package*.\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100625553,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n FROM node:alpine\r\n WORKDIR /path\r\n-COPY package*.\n\\ No newline at end of file\n+COPY package*.json ./\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100765561,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,3 @@\n FROM node:alpine\r\n WORKDIR /path\r\n-COPY package*.json ./\n\\ No newline at end of file\n+COPY package*.json ./\r\n"
+                },
+                {
+                    "date": 1756100771991,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,4 @@\n FROM node:alpine\r\n WORKDIR /path\r\n COPY package*.json ./\r\n+RUN \n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100779387,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,4 @@\n FROM node:alpine\r\n WORKDIR /path\r\n COPY package*.json ./\r\n-RUN \n\\ No newline at end of file\n+RUN npm install\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100785739,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,5 @@\n FROM node:alpine\r\n WORKDIR /path\r\n COPY package*.json ./\r\n-RUN npm install\n\\ No newline at end of file\n+RUN npm install\r\n+C\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100790823,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n FROM node:alpine\r\n WORKDIR /path\r\n COPY package*.json ./\r\n RUN npm install\r\n-C\n\\ No newline at end of file\n+COPY source dest\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100798636,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n FROM node:alpine\r\n WORKDIR /path\r\n COPY package*.json ./\r\n RUN npm install\r\n-COPY source dest\n\\ No newline at end of file\n+COPY \n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100803964,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n FROM node:alpine\r\n WORKDIR /path\r\n COPY package*.json ./\r\n RUN npm install\r\n-COPY \n\\ No newline at end of file\n+COPY . .\r\n+E\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100812022,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,5 +2,5 @@\n WORKDIR /path\r\n COPY package*.json ./\r\n RUN npm install\r\n COPY . .\r\n-E\n\\ No newline at end of file\n+EXPOSE 5173\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100817239,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,5 +2,6 @@\n WORKDIR /path\r\n COPY package*.json ./\r\n RUN npm install\r\n COPY . .\r\n-EXPOSE 5173\n\\ No newline at end of file\n+EXPOSE 5173\r\n+CMD [ \"executable\" ]\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100823584,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,5 +3,5 @@\n COPY package*.json ./\r\n RUN npm install\r\n COPY . .\r\n EXPOSE 5173\r\n-CMD [ \"executable\" ]\n\\ No newline at end of file\n+CMD [ \"npm\"  ]\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100830385,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,5 +3,5 @@\n COPY package*.json ./\r\n RUN npm install\r\n COPY . .\r\n EXPOSE 5173\r\n-CMD [ \"npm\"  ]\n\\ No newline at end of file\n+CMD [ \"npm\", \"run\" ]\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1756100835615,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,5 +3,5 @@\n COPY package*.json ./\r\n RUN npm install\r\n COPY . .\r\n EXPOSE 5173\r\n-CMD [ \"npm\", \"run\", \"\" ]\n\\ No newline at end of file\n+CMD [ \"npm\", \"run\", \"d\" ]\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1756100454781,
+            "name": "Commit-0",
+            "content": "Fr"
+        }
+    ]
+}

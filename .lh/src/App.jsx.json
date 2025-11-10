@@ -1,0 +1,30 @@
+{
+    "sourceFile": "src/App.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 3,
+            "patches": [
+                {
+                    "date": 1756704647109,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1756705582227,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,25 @@\n+// src/App.js\n+import { BrowserRouter as Router, Routes, Route } from \"react-router-dom\";\n+import { useState } from \"react\";\n+import Navbar from \"./components/Navbar\";\n+import Menu from \"./pages/Menu\";\n+\n+function App() {\n+  const [cart, setCart] = useState([]);\n+\n+  const addToCart = (item) => {\n+    setCart([...cart, item]);\n+  };\n+\n+  return (\n+    <Router>\n+      <Navbar />\n+      <Routes>\n+        <Route path=\"/menu\" element={<Menu addToCart={addToCart} />} />\n+        {/* Add Cart and Orders routes later */}\n+      </Routes>\n+    </Router>\n+  );\n+}\n+\n+export default App;\n"
+                },
+                {
+                    "date": 1756705625479,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n // src/App.js\n import { BrowserRouter as Router, Routes, Route } from \"react-router-dom\";\n import { useState } from \"react\";\n-import Navbar from \"./components/Navbar.jsx\";\n+import Navbar from \"./components/Navebar.jsx\";\n import Menu from \"./pages/Menu\";\n \n function App() {\n   const [cart, setCart] = useState([]);\n"
+                },
+                {
+                    "date": 1756706605699,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,30 @@\n+// src/App.js\n+import { BrowserRouter as Router, Routes, Route } from \"react-router-dom\";\n+import { useState } from \"react\";\n+import Navbar from \"./Components/Navebar.jsx\";\n+import Home from \"./pages/Home.jsx\";\n+import Menu from \"./pages/Menu.jsx\";\n+import Cart from \"./pages/Cart.jsx\";\n+import Orders from \"./pages/Orders.jsx\";\n+\n+function App() {\n+  const [cart, setCart] = useState([]);\n+\n+  const addToCart = (item) => setCart([...cart, item]);\n+  const removeFromCart = (index) =>\n+    setCart(cart.filter((_, i) => i !== index));\n+\n+  return (\n+    <Router>\n+      <Navbar />\n+      <Routes>\n+        <Route path=\"/\" element={<Home />} />\n+        <Route path=\"/menu\" element={<Menu addToCart={addToCart} />} />\n+        <Route path=\"/cart\" element={<Cart cart={cart} removeFromCart={removeFromCart} />} />\n+        <Route path=\"/orders\" element={<Orders />} />\n+      </Routes>\n+    </Router>\n+  );\n+}\n+\n+export default App;\n"
+                }
+            ],
+            "date": 1756704647109,
+            "name": "Commit-0",
+            "content": ""
+        }
+    ]
+}
