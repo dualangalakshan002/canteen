@@ -6,10 +6,25 @@ pipeline {
     }
 
     stages {
+        stage('Clean Workspace') {
+            steps {
+                echo "🧹 Cleaning workspace..."
+                deleteDir()
+            }
+        }
+
         stage('Checkout Code') {
             steps {
                 echo "📦 Pulling latest code from GitHub..."
-                git branch: 'main', url: 'https://github.com/dualangalakshan002/canteen.git'
+                checkout([
+                    $class: 'GitSCM',
+                    branches: [[name: '*/main']],
+                    doGenerateSubmoduleConfigurations: false,
+                    extensions: [],
+                    userRemoteConfigs: [[
+                        url: 'https://github.com/dualangalakshan002/canteen.git'
+                    ]]
+                ])
             }
         }
 
